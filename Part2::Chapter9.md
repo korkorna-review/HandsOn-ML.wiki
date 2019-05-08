@@ -3,6 +3,11 @@
 <br/>
 
 **텐서플로**는 수치 계산을 위한 강력한 오픈소스 소프트웨어 라이브러리이다.
+기본 동작 원리는 다음과 같습니다.
+* 파이썬으로 수행할 계산 그래프를 정의한다.
+* 텐서플로가 최적화된 C++ 코드를 사용해 그래프를 실행한다.
+
+![참고:https://www.easy-tensorflow.com/tf-tutorials/basics/graph-and-session](https://www.easy-tensorflow.com/files/1_2.png)
 
 ### 1. 설치
 ### 2. 첫번째 계산 그래프를 만들어 세션에서 실행하기
