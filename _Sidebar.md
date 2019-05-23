@@ -5,8 +5,8 @@
 #### Part1 머신러닝
 
 #### Part2 신경망과 딥러닝
-* [CH9. 텐서플로 시작하기](https://github.com/korkorna-review/HandsOn-ML/wiki/Part2:%3AChapter9)
-* [CH10.](https://github.com/korkorna-review/HandsOn-ML/wiki/Part2:%3AChapter10)
+* [CH09. 텐서플로 시작하기](https://github.com/korkorna-review/HandsOn-ML/wiki/Part2:%3AChapter9)
+* [CH10. 인공 신경망 소개](https://github.com/korkorna-review/HandsOn-ML/wiki/Part2:%3AChapter10)
 * [CH11.](https://github.com/korkorna-review/HandsOn-ML/wiki/Part2:%3AChapter11)
 * [CH12.](https://github.com/korkorna-review/HandsOn-ML/wiki/Part2:%3AChapter12)
 * [CH13.](https://github.com/korkorna-review/HandsOn-ML/wiki/Part2:%3AChapter13)
